@@ -10,10 +10,6 @@ Software engineer at RingCentral. Studied AI and machine learning at R V College
 </p>
 
 <p align="center">
-Published at IEEE: <a href="https://github.com/RaviiAithal/human_intervention_detection_on_tracks">finding people on railway tracks in real time</a>
-</p>
-
-<p align="center">
 <a href="https://www.linkedin.com/in/ravikiran-aithal-76674519b/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://leetcode.com/u/RavikiranAithal/">LeetCode</a> &nbsp;·&nbsp;
 <a href="https://www.kaggle.com/ravikiranaithal">Kaggle</a> &nbsp;·&nbsp;
