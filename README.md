@@ -1,46 +1,34 @@
-<h1 align="center">Hi 👋, I'm Ravikiran Aithal</h1>
-<h3 align="center">Artificial Intelligence & Machine Learning Student</h3>
-<img src="https://github.com/user-attachments/assets/dd9142e6-16b8-4767-8267-64bd69d24d6a" alt="coding" align="right" style="position: absolute; top: 0; right: 0; width: 300px;"/>
+<img src="assets/hero.svg" width="100%" alt="Ravikiran Aithal. I teach machines to see. A detection box follows a person crossing a railway track at night." />
 
-- 🎓 I’m currently studying **R V College Of Engineering**
+I build computer vision and language projects, and I like them best when they leave the notebook: a camera that raises an alarm, a browser extension that understands football commentary.
 
-- 🧑‍🎓 I’m currently learning **AI AND ML**
+**AI & ML at R V College of Engineering** · [LinkedIn](https://www.linkedin.com/in/ravikiran-aithal-76674519b/) · [LeetCode](https://leetcode.com/u/RavikiranAithal/) · [Instagram](https://www.instagram.com/ravi._.aithal/) · [Email](mailto:ravikiranaithal24@gmail.com)
 
-- 🛂 I’m looking to collaborate on **Machine Learning Projects**
+## The one in the picture
 
-- 📧 My mail **ravikiranaithal24@gmail.com**
+### [Spotting people on railway tracks](https://github.com/RaviiAithal/human_intervention_detection_on_tracks)
 
-- 📄 Know about my experiences [Resume](https://www.canva.com/design/DAGQki2ZjRs/H02KKVs2gkZKpYvcTzpu3A/edit?utm_content=DAGQki2ZjRs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+A YOLOv8 detector trained on a dataset collected and annotated for this project. **Published at an IEEE conference.**
 
+| mAP50 | Precision | Recall |
+| :---: | :---: | :---: |
+| **92.3%** | **95.2%** | **80.6%** |
 
+The [dataset is on Kaggle](https://www.kaggle.com/datasets/ravikiranaithal/human-intervention-detection-on-tracks) if you want to beat those numbers.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/ravikiran-aithal-76674519b/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://www.instagram.com/ravi._.aithal/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-  <a href="https://leetcode.com/u/RavikiranAithal/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="Leetcode" height="30" width="40" />
-  </a>
-</p>
+## More things I've built
 
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**GOALIE**](https://github.com/RaviiAithal/GOALIE-Live-Sports-Extension) | Reads football commentary and turns it into tactical insights in your browser | Hugging Face, Flask, JavaScript |
+| [**ClearZoneAI**](https://github.com/RaviiAithal/ClearZoneAI) | Watches a hazardous area and alerts when someone steps in | OpenCV, Python, JavaScript |
+| [**Job-Search**](https://github.com/RaviiAithal/Job-Search) | AI agents that find jobs and tailor your resume and cover letter | Groq, LLaMA 3, Streamlit |
+| [**Click fraud streaming**](https://github.com/RaviiAithal/SPA) | Streams ad clicks and filters out the fraudulent ones | Kafka, Flink, Docker |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-<a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-<a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> 
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> 
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
-<a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
-</p>
+## Toolbox
+
+<img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,sklearn,opencv,flask,kafka,docker" alt="Python, C++, PyTorch, TensorFlow, scikit-learn, OpenCV, Flask, Kafka, Docker" />
+
+---
+
+Working on something that needs to see or read? [Let's talk](mailto:ravikiranaithal24@gmail.com).
