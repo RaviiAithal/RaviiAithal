@@ -1,6 +1,10 @@
 <img src="assets/hero.svg" width="100%" alt="Ravikiran Aithal">
 
 <p align="center">
+<sub>These mountains are real. Each ridge is three months of my GitHub, and every peak is a day I built something.</sub>
+</p>
+
+<p align="center">
 I teach machines to see and read.<br>
 AI and machine learning at R V College of Engineering.
 </p>
