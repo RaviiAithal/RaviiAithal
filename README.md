@@ -6,7 +6,7 @@
 
 <p align="center">
 I teach machines to see and read.<br>
-AI and machine learning at R V College of Engineering.
+Software engineer at RingCentral. Studied AI and machine learning at R V College of Engineering.
 </p>
 
 <p align="center">
