@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" role="img" aria-labelledby="t d">
+<title id="t">Ravikiran</title><desc id="d">The name Ravikiran in huge letters beside a smiling sun in sunglasses, with rays turning slowly behind it.</desc>
+<style>
+.rays{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.sun{animation:bob 4s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(-7px) rotate(-4deg)}to{transform:translateY(7px) rotate(4deg)}}
+.l{animation:hop 6s ease-in-out infinite}@keyframes hop{0%,12%,100%{transform:translateY(0)}5%{transform:translateY(-16px)}}
+.shades{animation:tip 6s ease-in-out infinite}@keyframes tip{0%,60%,82%,100%{transform:translateY(0)}66%,76%{transform:translateY(32px)}}
+.eye{animation:wink 6s infinite}@keyframes wink{0%,69.5%,73%,100%{transform:scaleY(1)}71%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="1000" height="450" rx="18"/></clipPath>
+<g clip-path="url(#c)"><rect width="1000" height="450" fill="#ff7a2f"/>
+<g transform="translate(815 222)"><g class="rays" fill="#ff9a3d"><path d="M0 0L1100 0L1063 285Z"/><path d="M0 0L953 550L778 778Z"/><path d="M0 0L550 953L285 1063Z"/><path d="M0 0L0 1100L-285 1063Z"/><path d="M0 0L-550 953L-778 778Z"/><path d="M0 0L-953 550L-1063 285Z"/><path d="M0 0L-1100 0L-1063 -285Z"/><path d="M0 0L-953 -550L-778 -778Z"/><path d="M0 0L-550 -953L-285 -1063Z"/><path d="M0 0L-0 -1100L285 -1063Z"/><path d="M0 0L550 -953L778 -778Z"/><path d="M0 0L953 -550L1063 -285Z"/></g>
+<g class="sun"><circle r="128" fill="#ffd84a"/>
+<g fill="#35101f"><circle cx="-46" cy="-44" r="10"/><g transform="translate(46 -44)"><circle class="eye" r="10"/></g></g>
+<path d="M-46 56Q4 100 54 46" fill="none" stroke="#35101f" stroke-width="11" stroke-linecap="round"/>
+<g class="shades"><path d="M-112 -48H112" stroke="#35101f" stroke-width="12"/><path d="M-90 -48H-8V-26a41 34 0 0 1-82 0ZM8 -48H90V-26a41 34 0 0 1-82 0Z" fill="#35101f"/><path d="M-74 -36L-58 -10M24 -36L40 -10" stroke="#ff7a2f" stroke-width="7" stroke-linecap="round"/></g>
+</g></g>
+<g fill="none" stroke="#35101f" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(66 62)"><path class="l" style="animation-delay:0.00s" d="M0 130V0H48a35 35 0 0 1 0 70H0M42 70L82 130"/></g><g transform="translate(202 62)"><path class="l" style="animation-delay:0.12s" d="M0 130L45 0L90 130M17 90H73"/></g><g transform="translate(336 62)"><path class="l" style="animation-delay:0.24s" d="M0 0L45 130L90 0"/></g><g transform="translate(470 62)"><path class="l" style="animation-delay:0.36s" d="M0 0V130"/></g><g transform="translate(66 258)"><path class="l" style="animation-delay:0.48s" d="M0 0V130M80 0L4 76M34 48L84 130"/></g><g transform="translate(204 258)"><path class="l" style="animation-delay:0.60s" d="M0 0V130"/></g><g transform="translate(258 258)"><path class="l" style="animation-delay:0.72s" d="M0 130V0H48a35 35 0 0 1 0 70H0M42 70L82 130"/></g><g transform="translate(394 258)"><path class="l" style="animation-delay:0.84s" d="M0 130L45 0L90 130M17 90H73"/></g><g transform="translate(528 258)"><path class="l" style="animation-delay:0.96s" d="M0 130V0L82 130V0"/></g></g>
+</g></svg>
